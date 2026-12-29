@@ -96,7 +96,11 @@ organisation shown in the product is a fictional sample.
 
 <table>
   <tr>
-    <td><a href="https://github.com/MooketsiMagwaza/tandem#install"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/tandem/main/docs/images/reveal.webp" alt="Tandem demo showing an agent approval on Android and laptop activity on Linux" width="100%"></a></td>
+    <td width="63%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/tandem/main/docs/images/desktop-home.png" alt="Tandem on Linux showing system readings and coding sessions" width="100%"></td>
+    <td rowspan="2" width="37%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/tandem/main/docs/images/phone-agents.png" alt="Claude Code and Codex sessions on Android" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/MooketsiMagwaza/tandem/main/docs/images/desktop-phone.png" alt="Paired phone controls on the Linux desktop" width="100%"></td>
   </tr>
 </table>
 
@@ -115,7 +119,7 @@ or screen lock, or deny it. If I need a closer look, I can reopen the same termi
 | Android app | Kotlin, Jetpack Compose, OkHttp |
 | Connection | Tailscale, WebSockets, HTTP |
 
-[Watch the demo](https://github.com/MooketsiMagwaza/tandem/blob/main/docs/images/readme.mp4) · [Build and pair the apps](https://github.com/MooketsiMagwaza/tandem#install)
+[Build and pair the apps](https://github.com/MooketsiMagwaza/tandem#install)
 
 ### [Opaline — a local-first productivity workspace for Windows](https://github.com/MooketsiMagwaza/opaline)
 
