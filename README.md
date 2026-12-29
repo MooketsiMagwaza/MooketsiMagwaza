@@ -159,32 +159,44 @@ an optional calm screen saver make it a workspace for both organisation and atte
 | Verification | Vitest, Rust unit tests, documented Windows acceptance checks |
 | Delivery | NSIS, MSI, portable ZIP, SHA-256 checksums |
 
-### [University CS Docs — a guided computer-science learning platform](https://university-cs-docs.vercel.app)
+### [Daymark — a visual calendar, pages and a canvas for small teams](https://github.com/MooketsiMagwaza/daymark)
 
 <table>
   <tr>
-    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/university-cs-docs/functional-overview.webp" alt="CSI243 Functional Programming course overview" width="100%"></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/university-cs-docs/functional-thinking.webp" alt="Functional Thinking notes with a Haskell code example" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-cover.webp" alt="Daymark's Today screen: one large card for the next task, with the coming days in a black column" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-week.webp" alt="A calendar week with a different card for each kind of work" width="100%"></td>
   </tr>
   <tr>
-    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/university-cs-docs/haskell-playground.webp" alt="Browser-based Haskell playground" width="100%"></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/university-cs-docs/functional-review.webp" alt="Functional Programming review with flashcards" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-projects.webp" alt="Three project cards, each with its own colour and object" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-canvas.webp" alt="A canvas with a web page, a phone screen, sticky notes and live tasks" width="100%"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-people.webp" alt="Four people with what each is doing and the hours planned" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-night.webp" alt="The Today screen in dark mode" width="100%"></td>
   </tr>
 </table>
 
-University CS Docs is a course-from-scratch teaching platform for University of Botswana
-computer-science students, inspired by the guided learning style of Debbie Stokes and
-Khan Academy. A course develops concepts in sequence, then gives learners worked examples,
-browser-based code practice, cheat sheets, flashcards, quizzes, chapter assessments,
-resources, and a focus timer. CSI243 Functional Programming demonstrates the complete
-model with a beginner-first Haskell course from core ideas through practical problem solving.
+Planning a project usually means a calendar in one app, notes in another and drawings in a
+third. I built Daymark to keep them together: a sticky note on the canvas can become a task,
+the task can be dragged onto a day, and a page can show it live. It is in development, and
+the pictures show sample data.
 
-- Next.js and MDX course pages with reusable lesson, navigation, practice and review components.
-- Runnable browser playgrounds for Haskell, Python, JavaScript, Java, SQL, HTML and CSS.
-- Flashcards, quizzes, chapter assessments, cheat sheets, resources, progress and focus tools.
-- Public contribution guidance and project governance alongside the course material.
-- GitHub Actions, CodeQL and dependency review on changes.
-- Open-source repository: [MooketsiMagwaza/university-cs-docs](https://github.com/MooketsiMagwaza/university-cs-docs).
+- **Made to be recognised.** A call shows its people, a design shows its picture, and every
+  project keeps one colour and one object on every screen.
+- **One build, three ways to run it.** A browser demo, a team server with accounts, roles and
+  live updates, and a desktop app that saves its data as ordinary files.
+- **A locked design system.** Every screen uses the same tokens and components, and a script
+  rejects values from outside them.
+- **Tested as it is used.** Browser tests drive the built site, and one suite puts two people
+  on the same server. The [development log](https://github.com/MooketsiMagwaza/daymark/blob/main/DEVLOG.md)
+  records the reason for each decision.
+
+| Layer | What it uses |
+| --- | --- |
+| Interface | Astro, JavaScript, CSS, no UI framework |
+| Team server | Node.js, SQLite, server-sent events |
+| Desktop | Tauri 2, Rust |
+| Delivery | Docker Compose, GitHub Actions |
 
 ## Let's talk
 
