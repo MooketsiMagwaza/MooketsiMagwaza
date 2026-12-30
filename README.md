@@ -93,7 +93,7 @@ Open to full-stack, backend, platform and DevOps roles.
 
 **Live speech recognition and translation running entirely on the phone, joined to a full Chinese course.**
 
-<img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tingdong/tingdong-course.webp" alt="Three phones showing a daily plan, a character with its parts, and a tone question" width="100%">
+<img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tingdong/tingdong-tilt.webp" alt="The practice page on a tablet and a word on a phone" width="100%">
 
 - **Streaming speech recognition:** a 170 MB transducer model, compressed to 8 bits, turns the sound of other apps into text while people are still talking.
 - **A language pipeline on the device:** it cuts speech into sentences, splits Chinese into words by probability, looks them up in a 110,000-entry dictionary and translates them.
@@ -117,7 +117,7 @@ Open to full-stack, backend, platform and DevOps roles.
   </tr>
   <tr>
     <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tingdong/tingdong-culture.webp" alt="Six course paintings of Chinese culture and places" width="100%"></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tingdong/tingdong-browser.webp" alt="The course on a laptop and a tablet" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tingdong/tingdong-course.webp" alt="Three phones showing a daily plan, a character with its parts, and a tone question" width="100%"></td>
   </tr>
 </table>
 
