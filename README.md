@@ -89,11 +89,12 @@ Open to full-stack, backend, platform and DevOps roles.
 
 **Live speech recognition and translation running entirely on the phone, joined to a full Chinese course.**
 
-<img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tingdong/tingdong-course.webp" alt="Three phones showing a daily plan, a character with its parts, and a quiz" width="100%">
+<img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tingdong/tingdong-course.webp" alt="Three phones showing a daily plan, a character with its parts, and a tone question" width="100%">
 
 - **Streaming speech recognition:** a 170 MB transducer model, compressed to 8 bits, turns the sound of other apps into text while people are still talking.
 - **A language pipeline on the device:** it cuts speech into sentences, splits Chinese into words by probability, looks them up in a 110,000-entry dictionary and translates them.
 - **A model of the learner:** it estimates the chance you remember each of 491 words, picks questions at the right difficulty and schedules reviews with the FSRS algorithm.
+- **Pitch analysis in the browser:** it follows the melody of your voice and shows which syllable had the wrong tone. The recording never leaves the device.
 - **Python data pipelines** that join open dictionaries, subtitle word counts and volunteer sentences, and check every word before it ships.
 - **Works offline** in the browser and on Android from the same course code.
 
@@ -112,6 +113,7 @@ Open to full-stack, backend, platform and DevOps roles.
   </tr>
   <tr>
     <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tingdong/tingdong-culture.webp" alt="Six course paintings of Chinese culture and places" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tingdong/tingdong-browser.webp" alt="The course on a laptop and a tablet" width="100%"></td>
   </tr>
 </table>
 
