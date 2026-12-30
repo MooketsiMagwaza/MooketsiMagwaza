@@ -163,7 +163,7 @@ an optional calm screen saver make it a workspace for both organisation and atte
 
 <table>
   <tr>
-    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-cover.webp" alt="Daymark's Today screen: one large card for the next task, with the coming days in a black column" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-cover.webp" alt="Daymark's Today screen: projects as a tree on the left, and the week in coloured cards beside it" width="100%"></td>
     <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-week.webp" alt="A calendar week with a different card for each kind of work" width="100%"></td>
   </tr>
   <tr>
@@ -172,7 +172,7 @@ an optional calm screen saver make it a workspace for both organisation and atte
   </tr>
   <tr>
     <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-people.webp" alt="Four people with what each is doing and the hours planned" width="100%"></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-night.webp" alt="The Today screen in dark mode" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-light.webp" alt="The Today screen in light mode" width="100%"></td>
   </tr>
 </table>
 
