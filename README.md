@@ -59,7 +59,7 @@ Open to full-stack, backend, platform and DevOps roles.
 
 **A native Android app and a Rust system service, connected in real time over a private network.**
 
-<img src="https://raw.githubusercontent.com/MooketsiMagwaza/tandem/main/docs/images/desktop-home.png" alt="The laptop window: the phone's battery and readings first, the laptop's beside them" width="100%">
+<img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tandem/tandem-tilt.webp" alt="Tandem on a laptop and a phone: the battery of both, and an agent waiting for an answer" width="100%">
 
 - **Native on both ends:** Kotlin and Jetpack Compose on Android; an async Rust service on Linux that reads `/proc` and `/sys` and speaks D-Bus.
 - **Real-time WebSocket protocol** with bounded queues, so one slow device can't hold up the others.
@@ -84,6 +84,9 @@ Open to full-stack, backend, platform and DevOps roles.
   <tr>
     <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/tandem/main/docs/images/phone-agents.png" alt="Claude Code and Codex on Android" width="100%"></td>
     <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/tandem/main/docs/images/phone-widgets.png" alt="Moving and resizing widgets on Android" width="100%"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/tandem/main/docs/images/desktop-home.png" alt="The laptop window: the phone's battery and readings first, the laptop's beside them" width="100%"></td>
   </tr>
 </table>
 
