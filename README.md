@@ -29,7 +29,7 @@ Open to full-stack, backend, platform and DevOps roles.
 
 **Asset and stock management on Rust microservices, with a full observability stack.**
 
-<img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tagwise/tagwise-home.webp" alt="Stock alerts, activity and stock by site" width="100%">
+<img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tagwise/tagwise-cover.webp" alt="Tagwise on a laptop and a phone: what needs attention, and the list of assets" width="100%">
 
 - **Five Rust services** for identity, register, notifications, media and operations, each with its own PostgreSQL database and migrations.
 - **Full observability:** Prometheus metrics from every service, OpenTelemetry traces through a collector into Tempo, container metrics from cAdvisor, and a Grafana dashboard provisioned from code.
@@ -50,6 +50,7 @@ Open to full-stack, backend, platform and DevOps roles.
   </tr>
   <tr>
     <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tagwise/tagwise-phone-register.webp" alt="Register in an iPhone frame" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tagwise/tagwise-home.webp" alt="Stock alerts, activity and stock by site" width="100%"></td>
   </tr>
 </table>
 
@@ -59,7 +60,7 @@ Open to full-stack, backend, platform and DevOps roles.
 
 **A native Android app and a Rust system service, connected in real time over a private network.**
 
-<img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tandem/tandem-tilt.webp" alt="Tandem on a laptop and a phone: the battery of both, and an agent waiting for an answer" width="100%">
+<img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tandem/tandem-cover.webp" alt="Tandem in blue on a laptop and a phone: the battery of both, and an agent waiting for an answer" width="100%">
 
 - **Native on both ends:** Kotlin and Jetpack Compose on Android; an async Rust service on Linux that reads `/proc` and `/sys` and speaks D-Bus.
 - **Real-time WebSocket protocol** with bounded queues, so one slow device can't hold up the others.
