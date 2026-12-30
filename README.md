@@ -1,64 +1,55 @@
 # Mooketsi Vincent Magwaza
 
-**Full-stack engineer** based in Gaborone, Botswana.  
-Open to backend, full-stack and platform roles.
+**Full-stack and platform engineer** in Gaborone, Botswana.  
+I build whole systems: the app, the services behind it, the data, the infrastructure and the observability.
+
+Open to full-stack, backend, platform and DevOps roles.
 
 [CV (PDF)](https://mooketsimagwaza.github.io/portfolio/Mooketsi-Magwaza-CV.pdf) ·
 [Portfolio](https://mooketsimagwaza.github.io/portfolio/) ·
 [Email](mailto:mooketsimagwazajr@gmail.com) ·
 [Repositories](https://github.com/MooketsiMagwaza?tab=repositories)
 
-**Languages:** TypeScript, JavaScript, Rust, Python, SQL, Go, Java, Kotlin  
-**Core tools:** React, Next.js, Axum, FastAPI, PostgreSQL, PostGIS, Redis, Docker, GitHub Actions
+## What I work with
 
-## Highlights
-
-- Builds across web, Android, Linux desktop and backend services.
-- Designed five Rust services, each with its own PostgreSQL database, with tracing and metrics.
-- Runs speech recognition and translation on the phone itself, in Kotlin.
-- Tests in GitHub Actions: unit, browser and database.
-
-| Project | What it is | Status |
+| Area | Tools and techniques | Built in |
 | --- | --- | --- |
-| [Daymark](#daymark) | Calendar, pages and canvas for small teams | In development |
-| [Tandem](#tandem) | Linux coding sessions and calls, from Android | Working, build from source |
-| [Tingdong](#tingdong-听懂) | Chinese course with live video captions | Android alpha, course live in the browser |
-| [Tagwise](#tagwise) | Shared register for assets and stock | Sample workspace |
+| **Backend and APIs** | Rust, Axum, Tokio, Node.js, microservices, WebSockets, server-sent events, OpenAPI | [Tagwise](#tagwise), [Tandem](#tandem), [Daymark](#daymark) |
+| **Observability** | OpenTelemetry, Prometheus, Grafana, Tempo, cAdvisor, structured logs | [Tagwise](#tagwise) |
+| **DevOps** | Docker Compose, nginx, Caddy, systemd, GitHub Actions, `.deb` and Arch packages | [Tagwise](#tagwise), [Daymark](#daymark), [Tandem](#tandem) |
+| **Data engineering** | PostgreSQL, Redis, SQLite, Python pipelines, migrations, transactional outbox, import validation | [Tagwise](#tagwise), [Tingdong](#tingdong-听懂) |
+| **On-device AI** | Streaming speech recognition, 8-bit ONNX models, machine translation, word segmentation | [Tingdong](#tingdong-听懂) |
+| **Mobile and desktop** | Kotlin, Jetpack Compose, Tauri 2, D-Bus | [Tandem](#tandem), [Tingdong](#tingdong-听懂), [Daymark](#daymark) |
+| **Web** | TypeScript, React, Astro, Vite, MapLibre | [Tagwise](#tagwise), [Tingdong](#tingdong-听懂), [Daymark](#daymark) |
+| **Security** | JWT, Argon2id, role-based access, rate limiting, hardware-backed keys, signed challenges | [Tagwise](#tagwise), [Tandem](#tandem) |
 
 ## Projects
 
-### [Daymark](https://github.com/MooketsiMagwaza/daymark)
+### [Tagwise](https://github.com/MooketsiMagwaza/tagwise)
 
-Daymark combines a calendar, pages and a shared canvas for small teams.
+**Asset and stock management on Rust microservices, with a full observability stack.**
 
-<img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-cover.webp" alt="Today view with project tree and weekly cards" width="100%">
+<img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tagwise/tagwise-home.webp" alt="Stock alerts, activity and stock by site" width="100%">
 
-**In development.** Screenshots show sample data.
+- **Five Rust services** for identity, register, notifications, media and operations, each with its own PostgreSQL database and migrations.
+- **Full observability:** Prometheus metrics from every service, OpenTelemetry traces through a collector into Tempo, container metrics from cAdvisor, and a Grafana dashboard provisioned from code.
+- **Safe under concurrency:** idempotent stock movements, version checks on edits, and stock that can't go below zero, all tested against PostgreSQL.
+- **Reliable events:** a transactional outbox with leases and at-least-once delivery.
+- **Production-style delivery:** an nginx gateway, a Docker Compose stack, and an API reference generated from 67 OpenAPI operations and checked in CI.
+- **A complete web app:** QR and barcode scanning, Excel and CSV import with row-level validation, shared stock-takes and a live map of sites.
 
-- Turn canvas notes into tasks and drag them onto the calendar.
-- Show live tasks on pages.
-- Manage accounts and roles on a team server with live updates.
-- Save projects as local files in the desktop app.
-- Browser tests include two users on the same server.
-
-**Stack:** Astro, JavaScript, CSS, Node.js, SQLite, server-sent events, Tauri 2, Rust, Docker Compose, GitHub Actions
-
-[Development log](https://github.com/MooketsiMagwaza/daymark/blob/main/DEVLOG.md)
+**Stack:** Rust, Axum, SQLx, PostgreSQL, Redis, nginx, Docker Compose, OpenTelemetry, Prometheus, Grafana, Tempo, cAdvisor, React, TypeScript, Vite, MapLibre, ZXing, OpenAPI, GitHub Actions
 
 <details>
-<summary>More of Daymark</summary>
+<summary>More of Tagwise</summary>
 
 <table>
   <tr>
-    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-week.webp" alt="Calendar cards by work type" width="100%"></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-projects.webp" alt="Three colour-coded project cards" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tagwise/tagwise-register.webp" alt="Asset register with filters and saved views" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tagwise/tagwise-phone-home.webp" alt="Dashboard in an iPhone frame" width="100%"></td>
   </tr>
   <tr>
-    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-canvas.webp" alt="Canvas with screens, notes and tasks" width="100%"></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-people.webp" alt="Four people’s tasks and planned hours" width="100%"></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-dark.webp" alt="Today in dark mode" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tagwise/tagwise-phone-register.webp" alt="Register in an iPhone frame" width="100%"></td>
   </tr>
 </table>
 
@@ -66,19 +57,21 @@ Daymark combines a calendar, pages and a shared canvas for small teams.
 
 ### [Tandem](https://github.com/MooketsiMagwaza/tandem)
 
-Tandem lets you manage Linux coding sessions from Android over Tailscale.
+**A native Android app and a Rust system service, connected in real time over a private network.**
 
 <img src="https://raw.githubusercontent.com/MooketsiMagwaza/tandem/main/docs/images/desktop-home.png" alt="Linux system readings and coding sessions" width="100%">
 
-- Follow Claude Code and Codex sessions and reopen the same terminal.
-- Approve Claude commands using a fingerprint or screen lock, or deny them.
-- Dictate replies and review transcripts before sending.
-- Answer phone calls and reply to notifications from Linux.
-- Share checklists and resume interrupted file uploads from the last confirmed byte.
+- **Native on both ends:** Kotlin and Jetpack Compose on Android; an async Rust service on Linux that reads `/proc` and `/sys` and speaks D-Bus.
+- **Real-time WebSocket protocol** with bounded queues, so one slow device can't hold up the others.
+- **AI agent control:** follow Claude Code and Codex sessions, and approve commands from the phone with a fingerprint.
+- **Remote terminal** protected by keys in Android's secure keystore, signing a fresh challenge for every session.
+- **Deep system integration:** calls, notifications, media controls, clipboard, voice dictation, home-screen widgets and resumable file transfer.
+- **No cloud:** devices meet directly over an encrypted Tailscale network.
 
-**Stack:** Rust, Axum, Tokio, D-Bus, tmux, Tauri 2, JavaScript, HTML, CSS, Kotlin, Jetpack Compose, OkHttp, Tailscale, WebSockets, HTTP
+**Stack:** Rust, Tokio, Axum, WebSockets, D-Bus, tmux, systemd, Kotlin, Jetpack Compose, Android Keystore, OkHttp, Tauri 2, JavaScript, Tailscale, GitHub Actions
 
-[Build and pair the apps](https://github.com/MooketsiMagwaza/tandem#install)
+[Try it in the browser](https://mooketsimagwaza.github.io/tandem/) ·
+[Architecture](https://github.com/MooketsiMagwaza/tandem/blob/main/docs/ARCHITECTURE.md)
 
 <details>
 <summary>More of Tandem</summary>
@@ -94,20 +87,17 @@ Tandem lets you manage Linux coding sessions from Android over Tailscale.
 
 ### [Tingdong 听懂](https://github.com/MooketsiMagwaza/tingdong)
 
-Tingdong combines an HSK 1 and 2 Chinese course with live video captions.
+**Live speech recognition and translation running entirely on the phone, joined to a full Chinese course.**
 
 <img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tingdong/tingdong-course.webp" alt="Three phones showing a daily plan, a character with its parts, and a quiz" width="100%">
 
-**In development.** The Android alpha has run only on an Android 16 emulator.
-Screenshots use a fictional learner and sample dialogue.
+- **Streaming speech recognition:** a 170 MB transducer model, compressed to 8 bits, turns the sound of other apps into text while people are still talking.
+- **A language pipeline on the device:** it cuts speech into sentences, splits Chinese into words by probability, looks them up in a 110,000-entry dictionary and translates them.
+- **A model of the learner:** it estimates the chance you remember each of 491 words, picks questions at the right difficulty and schedules reviews with the FSRS algorithm.
+- **Python data pipelines** that join open dictionaries, subtitle word counts and volunteer sentences, and check every word before it ships.
+- **Works offline** in the browser and on Android from the same course code.
 
-- Study 491 words and 371 characters with stroke guides and memory aids.
-- Practise tones and speaking, take mock exams and review missed words offline.
-- See Chinese, pinyin and English captions over apps that share audio.
-- Tap words for definitions from a 110,000-entry dictionary, and save caption lines as flashcards.
-- Speech recognition, translation and dictionary lookup run on the device.
-
-**Stack:** React 19, TypeScript, Vite, FSRS, Kotlin, Jetpack Compose, MediaProjection, sherpa-onnx, ML Kit, CC-CEDICT, GitHub Actions
+**Stack:** Kotlin, Jetpack Compose, sherpa-onnx, ONNX, ML Kit, MediaProjection, React 19, TypeScript, Vite, FSRS, Python, GitHub Actions
 
 [Open the course](https://mooketsimagwaza.github.io/tingdong/course/) ·
 [Website and guides](https://mooketsimagwaza.github.io/tingdong/)
@@ -127,33 +117,37 @@ Screenshots use a fictional learner and sample dialogue.
 
 </details>
 
-### [Tagwise](https://github.com/MooketsiMagwaza/tagwise)
+### [Daymark](https://github.com/MooketsiMagwaza/daymark)
 
-Tagwise tracks an organisation’s assets and stock across sites in a browser.
+**A real-time team workspace: calendar, documents and a design canvas in one window.**
 
-<img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tagwise/tagwise-home.webp" alt="Stock alerts, activity and stock by site" width="100%">
+<img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-cover.webp" alt="Today view with project tree and weekly cards" width="100%">
 
-**Sample workspace.** The organisation is fictional. The browser app does not yet call the five Rust services.
-The public repository remains **all rights reserved** pending licence selection.
+- **Live collaboration:** changes merge field by field, so two people can edit the same task and neither loses work.
+- **A server built from first principles:** accounts, roles, live updates and offline catch-up in Node.js and SQLite, with no packages.
+- **A canvas engine written from scratch:** ink, snapping, connectors, and PNG, SVG and PDF export.
+- **One codebase, three targets:** browser, self-hosted team server, and a desktop app that saves plain files.
+- **Simple to run yourself:** one setup script, Docker Compose, automatic HTTPS through Caddy and daily backups.
+- **Tested as it's used:** CI drives the built app in real browsers, with two people on one server.
 
-- Filter the register, save views and review conflicting edits before overwriting data.
-- Track batches and flag expired or expiring stock.
-- Scan QR codes and barcodes, enter codes manually and print QR labels.
-- Import Excel and CSV files with duplicate checks and error reports.
-- Run stock-takes with multiple people and view sites on a map.
+**Stack:** JavaScript, Astro, Node.js, SQLite, server-sent events, Tauri 2, Rust, Docker Compose, Caddy, Playwright, GitHub Actions
 
-**Stack:** React 18, TypeScript, Vite, MapLibre, ZXing, SheetJS, Rust, Axum, tower, PostgreSQL per service, Redis, nginx, Docker Compose, OpenTelemetry, Prometheus, Grafana, Tempo, Fumadocs, OpenAPI, GitHub Actions, Dependabot
+[Architecture](https://github.com/MooketsiMagwaza/daymark/blob/main/docs/ARCHITECTURE.md)
 
 <details>
-<summary>More of Tagwise</summary>
+<summary>More of Daymark</summary>
 
 <table>
   <tr>
-    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tagwise/tagwise-register.webp" alt="Asset register with filters and saved views" width="100%"></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tagwise/tagwise-phone-home.webp" alt="Dashboard in an iPhone frame" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-week.webp" alt="Calendar cards by work type" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-projects.webp" alt="Three colour-coded project cards" width="100%"></td>
   </tr>
   <tr>
-    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tagwise/tagwise-phone-register.webp" alt="Register in an iPhone frame" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-canvas.webp" alt="Canvas with screens, notes and tasks" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-people.webp" alt="Four people’s tasks and planned hours" width="100%"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-dark.webp" alt="Today in dark mode" width="100%"></td>
   </tr>
 </table>
 
