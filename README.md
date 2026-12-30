@@ -121,43 +121,43 @@ or screen lock, or deny it. If I need a closer look, I can reopen the same termi
 
 [Build and pair the apps](https://github.com/MooketsiMagwaza/tandem#install)
 
-### [Opaline — a local-first productivity workspace for Windows](https://github.com/MooketsiMagwaza/opaline)
+### [Tingdong 听懂 — a Chinese course, with live captions for real videos](https://github.com/MooketsiMagwaza/tingdong)
 
 <table>
   <tr>
-    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/opaline/opaline-home.webp" alt="Opaline Home with organised desktop panes and a bottom taskbar mirror" width="100%"></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/opaline/opaline-apps.webp" alt="Opaline's searchable catalogue of installed Windows apps" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tingdong/tingdong-course.webp" alt="Three phones with the course: a plan for the day, a new character with its parts and a memory hook, and a right answer in a quiz" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tingdong/tingdong-cover.webp" alt="Tingdong on a phone: a floating box with Chinese, pinyin and English over a drawn video of a noodle stall" width="100%"></td>
   </tr>
   <tr>
-    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/opaline/opaline-screen-time.webp" alt="Opaline's local screen-time totals and daily chart" width="100%"></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/opaline/opaline-focus.webp" alt="Opaline's focus timer and daily progress" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tingdong/tingdong-word.webp" alt="The floating box up close, with a word tapped and its meaning below" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tingdong/tingdong-screens.webp" alt="Three phones: with pinyin and English, with only the Chinese, and with the box shrunk to a dot" width="100%"></td>
   </tr>
 </table>
 
-Opaline turns a crowded Windows desktop into one purpose-built productivity workspace.
-A hotkey opens a full-screen acrylic layer that brings together organised Desktop panes,
-custom home screens, a searchable installed-app library, and a mirror of pinned and
-running apps. Local screen-time history, a configurable Pomodoro timer, Zen prompts, and
-an optional calm screen saver make it a workspace for both organisation and attention.
+I am teaching myself Chinese. A course gets me the words, but the Chinese I want to
+understand is spoken fast, in short videos, by people who are not thinking of learners.
+Tingdong is for both: a course through HSK 1 and 2, and captions that show the same words
+when real people say them. The name means to understand what you hear. It is in development,
+and the pictures show a made-up learner and made-up lines.
 
-- **Safe file boundary.** Opaline reads the Desktop but never moves, renames or deletes
-  its files. It makes no network requests.
-- **Native Windows integration.** Tauri 2 and Rust handle the global hotkey, window
-  lifecycle, app catalogue, icons, taskbar state, previews and local persistence.
-- **Plain web interface.** Framework-free TypeScript and CSS render the acrylic launcher,
-  search, panes, settings, screen-time charts and focus views through WebView2.
-- **Local data.** Pane metadata, custom screens, settings and usage totals stay on the
-  computer. Window previews stay in memory.
-- **Published Windows builds.** Release v0.2.1 is available as NSIS, MSI and portable
-  packages. Remaining physical Windows checks are listed in the repository work order.
+- **A course to finish by yourself.** 491 words, all 371 characters with their strokes and
+  a memory hook, tone training, stories, speaking drills and practice exams.
+- **Quizzes that follow what you know.** The app keeps a chance of recall for every word,
+  picks each question from it, and brings back what you got wrong.
+- **Captions over any app that shares its sound.** Chinese appears while it is spoken,
+  then its pinyin and English. Tap a word for its meaning, from a dictionary of 110,000.
+- **On the phone.** Speech recognition, the dictionary and translation run on the device.
+  There is no server.
+- **Two halves, not joined yet.** The course is a web app of its own, and the public
+  repository holds the captions. Those have run on an Android 16 emulator. A real phone
+  comes next.
 
 | Layer | What it uses |
 | --- | --- |
-| Interface | TypeScript, CSS, WebView2 |
-| Native backend | Tauri 2, Rust, Windows APIs |
-| Local storage | JSON metadata and WebView local storage |
-| Verification | Vitest, Rust unit tests, documented Windows acceptance checks |
-| Delivery | NSIS, MSI, portable ZIP, SHA-256 checksums |
+| Course | React 19, TypeScript, Vite, FSRS spaced repetition, works offline |
+| Captions | Kotlin, Jetpack Compose, a foreground service with MediaProjection |
+| On the device | sherpa-onnx speech recognition, ML Kit translation, CC-CEDICT |
+| Delivery | GitHub Actions (unit tests, drawn screens, lint, release build) |
 
 ### [Daymark — a visual calendar, pages and a canvas for small teams](https://github.com/MooketsiMagwaza/daymark)
 
