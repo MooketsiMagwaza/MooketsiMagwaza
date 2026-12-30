@@ -126,11 +126,11 @@ or screen lock, or deny it. If I need a closer look, I can reopen the same termi
 <table>
   <tr>
     <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tingdong/tingdong-course.webp" alt="Three phones with the course: a plan for the day, a new character with its parts and a memory hook, and a right answer in a quiz" width="100%"></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tingdong/tingdong-cover.webp" alt="Tingdong on a phone: a floating box with Chinese, pinyin and English over a drawn video of a noodle stall" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tingdong/tingdong-cover.webp" alt="Tingdong on a phone: a floating box with Chinese, pinyin and English over a painted video of a noodle stall, next to a woman with earphones and a phone" width="100%"></td>
   </tr>
   <tr>
     <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tingdong/tingdong-word.webp" alt="The floating box up close, with a word tapped and its meaning below" width="100%"></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tingdong/tingdong-screens.webp" alt="Three phones: with pinyin and English, with only the Chinese, and with the box shrunk to a dot" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tingdong/tingdong-culture.webp" alt="Six paintings from the course: a Peking opera face, a lion dance, tea, hotpot, Spring Festival and a train through a building in Chongqing" width="100%"></td>
   </tr>
 </table>
 
@@ -140,24 +140,29 @@ Tingdong is for both: a course through HSK 1 and 2, and captions that show the s
 when real people say them. The name means to understand what you hear. It is in development,
 and the pictures show a made-up learner and made-up lines.
 
+[Open the course in your browser](https://mooketsimagwaza.github.io/tingdong/course/) ·
+[Website and guides](https://mooketsimagwaza.github.io/tingdong/)
+
 - **A course to finish by yourself.** 491 words, all 371 characters with their strokes and
   a memory hook, tone training, stories, speaking drills and practice exams.
 - **Quizzes that follow what you know.** The app keeps a chance of recall for every word,
   picks each question from it, and brings back what you got wrong.
 - **Captions over any app that shares its sound.** Chinese appears while it is spoken,
   then its pinyin and English. Tap a word for its meaning, from a dictionary of 110,000.
+- **The two feed each other.** Save a word from a video and it comes back as a flashcard,
+  with the line it was heard in. Words the course teaches stand out in the captions.
+- **More than words.** Paintings of food, festivals and places, each with its word and a story.
 - **On the phone.** Speech recognition, the dictionary and translation run on the device.
   There is no server.
-- **Two halves, not joined yet.** The course is a web app of its own, and the public
-  repository holds the captions. Those have run on an Android 16 emulator. A real phone
-  comes next.
+- **Still an alpha.** The Android app holds both halves and has run on an Android 16
+  emulator. A real phone comes next.
 
 | Layer | What it uses |
 | --- | --- |
 | Course | React 19, TypeScript, Vite, FSRS spaced repetition, works offline |
 | Captions | Kotlin, Jetpack Compose, a foreground service with MediaProjection |
 | On the device | sherpa-onnx speech recognition, ML Kit translation, CC-CEDICT |
-| Delivery | GitHub Actions (unit tests, drawn screens, lint, release build) |
+| Delivery | GitHub Actions (unit and browser tests, drawn screens, lint, release build, website) |
 
 ### [Daymark — a visual calendar, pages and a canvas for small teams](https://github.com/MooketsiMagwaza/daymark)
 
