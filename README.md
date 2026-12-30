@@ -39,58 +39,44 @@ opportunities.
 
 ## Selected work
 
-### [Tagwise — a shared register for an organisation's assets and stock](https://github.com/MooketsiMagwaza/tagwise)
+### [Daymark — a visual calendar, pages and a canvas for small teams](https://github.com/MooketsiMagwaza/daymark)
 
 <table>
   <tr>
-    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tagwise/tagwise-home.webp" alt="The Tagwise home screen: items needing attention, recent activity, a stock-take in progress, and stock by site" width="100%"></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tagwise/tagwise-register.webp" alt="The Tagwise register: a table of assets with saved views, filters, and status" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-cover.webp" alt="Daymark's Today screen: projects as a tree on the left, and the week in coloured cards beside it" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-week.webp" alt="A calendar week with a different card for each kind of work" width="100%"></td>
   </tr>
   <tr>
-    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tagwise/tagwise-phone-home.webp" alt="Tagwise home screen in an iPhone frame" width="100%"></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tagwise/tagwise-phone-register.webp" alt="Tagwise asset register in an iPhone frame" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-projects.webp" alt="Three project cards, each with its own colour and object" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-canvas.webp" alt="A canvas with a web page, a phone screen, sticky notes and live tasks" width="100%"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-people.webp" alt="Four people with what each is doing and the hours planned" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-dark.webp" alt="The Today screen in dark mode" width="100%"></td>
   </tr>
 </table>
 
-Tagwise started when my sister needed a practical way to track pharmacy expiry dates,
-batches and bulk stock without paying for a desktop point-of-sale subscription plus
-separate extensions. It keeps the familiar Excel-like table and import/export workflow,
-then adds expiry alerts, QR and barcode scanning, printable labels, stock history,
-multi-person stock-takes, roles and site maps. It runs in the browser rather than requiring
-a dedicated desktop client. The long-term goal is an open-source alternative, but the
-public repository is still all rights reserved until a licence is selected. The
-organisation shown in the product is a fictional sample.
+Planning a project usually means a calendar in one app, notes in another and drawings in a
+third. I built Daymark to keep them together: a sticky note on the canvas can become a task,
+the task can be dragged onto a day, and a page can show it live. It is in development, and
+the pictures show sample data.
 
-- **A flat Apple-style interface.** System-like surfaces, grouped lists, hairline borders,
-  one accent, and no decorative gradients keep the data-dense workspace calm on desktop
-  and phone.
-- **The register.** Saved views, filters and sorting, asset and stock pages with check-out,
-  issue and receive, comments, history, and roles; edits made from an out-of-date copy open
-  a conflict dialog instead of overwriting.
-- **Scan and label.** Camera scanning with a manual-entry fallback, and printable QR label
-  sheets.
-- **Import and export.** An Excel and CSV import wizard that matches columns, checks every
-  row, handles duplicates, and writes a problem report.
-- **Expiry and batch control.** Stock lines store batch and expiry dates; the register
-  highlights near-expiry and expired dates, the dashboard calls out expiring batches, and
-  a saved view isolates stock approaching expiry.
-- **Stock-takes** several people can run at once, and a map of sites.
-- **Five Rust services.** Identity, register, notifications, media, and ops, each with its
-  own database and migrations, behind an nginx gateway. The register service's database
-  tests (concurrent issues never take stock below zero, retries are idempotent, workspaces
-  are isolated) run in CI on PostgreSQL, and a smoke test signs in by one-time code and
-  checks that another account is refused. The app runs on a sample workspace in the browser
-  and does not call the services yet.
+- **Made to be recognised.** A call shows its people, a design shows its picture, and every
+  project keeps one colour and one object on every screen.
+- **One build, three ways to run it.** A browser demo, a team server with accounts, roles and
+  live updates, and a desktop app that saves its data as ordinary files.
+- **A locked design system.** Every screen uses the same tokens and components, and a script
+  rejects values from outside them.
+- **Tested as it is used.** Browser tests drive the built site, and one suite puts two people
+  on the same server. The [development log](https://github.com/MooketsiMagwaza/daymark/blob/main/DEVLOG.md)
+  records the reason for each decision.
 
 | Layer | What it uses |
 | --- | --- |
-| Front end | React 18, TypeScript, Vite, MapLibre, ZXing, SheetJS |
-| Services | Rust, Axum, tower; identity, register, notifications, media, ops |
-| Gateway and runtime | nginx, Docker Compose |
-| Data | PostgreSQL (a database per service), Redis |
-| Observability | OpenTelemetry, Prometheus, Grafana, Tempo; a request ID in every log line |
-| Docs | Fumadocs, with an OpenAPI reference generated from the services |
-| Delivery | GitHub Actions (lint, type-check, tests, build, compose validation, database tests), Dependabot |
+| Interface | Astro, JavaScript, CSS, no UI framework |
+| Team server | Node.js, SQLite, server-sent events |
+| Desktop | Tauri 2, Rust |
+| Delivery | Docker Compose, GitHub Actions |
 
 ### [Tandem — a Linux laptop and an Android phone over Tailscale](https://github.com/MooketsiMagwaza/tandem)
 
@@ -159,44 +145,58 @@ and the pictures show a made-up learner and made-up lines.
 | On the device | sherpa-onnx speech recognition, ML Kit translation, CC-CEDICT |
 | Delivery | GitHub Actions (unit tests, drawn screens, lint, release build) |
 
-### [Daymark — a visual calendar, pages and a canvas for small teams](https://github.com/MooketsiMagwaza/daymark)
+### [Tagwise — a shared register for an organisation's assets and stock](https://github.com/MooketsiMagwaza/tagwise)
 
 <table>
   <tr>
-    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-cover.webp" alt="Daymark's Today screen: projects as a tree on the left, and the week in coloured cards beside it" width="100%"></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-week.webp" alt="A calendar week with a different card for each kind of work" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tagwise/tagwise-home.webp" alt="The Tagwise home screen: items needing attention, recent activity, a stock-take in progress, and stock by site" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tagwise/tagwise-register.webp" alt="The Tagwise register: a table of assets with saved views, filters, and status" width="100%"></td>
   </tr>
   <tr>
-    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-projects.webp" alt="Three project cards, each with its own colour and object" width="100%"></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-canvas.webp" alt="A canvas with a web page, a phone screen, sticky notes and live tasks" width="100%"></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-people.webp" alt="Four people with what each is doing and the hours planned" width="100%"></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/daymark/daymark-dark.webp" alt="The Today screen in dark mode" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tagwise/tagwise-phone-home.webp" alt="Tagwise home screen in an iPhone frame" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/MooketsiMagwaza/MooketsiMagwaza/main/assets/tagwise/tagwise-phone-register.webp" alt="Tagwise asset register in an iPhone frame" width="100%"></td>
   </tr>
 </table>
 
-Planning a project usually means a calendar in one app, notes in another and drawings in a
-third. I built Daymark to keep them together: a sticky note on the canvas can become a task,
-the task can be dragged onto a day, and a page can show it live. It is in development, and
-the pictures show sample data.
+Tagwise started when my sister needed a practical way to track pharmacy expiry dates,
+batches and bulk stock without paying for a desktop point-of-sale subscription plus
+separate extensions. It keeps the familiar Excel-like table and import/export workflow,
+then adds expiry alerts, QR and barcode scanning, printable labels, stock history,
+multi-person stock-takes, roles and site maps. It runs in the browser rather than requiring
+a dedicated desktop client. The long-term goal is an open-source alternative, but the
+public repository is still all rights reserved until a licence is selected. The
+organisation shown in the product is a fictional sample.
 
-- **Made to be recognised.** A call shows its people, a design shows its picture, and every
-  project keeps one colour and one object on every screen.
-- **One build, three ways to run it.** A browser demo, a team server with accounts, roles and
-  live updates, and a desktop app that saves its data as ordinary files.
-- **A locked design system.** Every screen uses the same tokens and components, and a script
-  rejects values from outside them.
-- **Tested as it is used.** Browser tests drive the built site, and one suite puts two people
-  on the same server. The [development log](https://github.com/MooketsiMagwaza/daymark/blob/main/DEVLOG.md)
-  records the reason for each decision.
+- **A flat Apple-style interface.** System-like surfaces, grouped lists, hairline borders,
+  one accent, and no decorative gradients keep the data-dense workspace calm on desktop
+  and phone.
+- **The register.** Saved views, filters and sorting, asset and stock pages with check-out,
+  issue and receive, comments, history, and roles; edits made from an out-of-date copy open
+  a conflict dialog instead of overwriting.
+- **Scan and label.** Camera scanning with a manual-entry fallback, and printable QR label
+  sheets.
+- **Import and export.** An Excel and CSV import wizard that matches columns, checks every
+  row, handles duplicates, and writes a problem report.
+- **Expiry and batch control.** Stock lines store batch and expiry dates; the register
+  highlights near-expiry and expired dates, the dashboard calls out expiring batches, and
+  a saved view isolates stock approaching expiry.
+- **Stock-takes** several people can run at once, and a map of sites.
+- **Five Rust services.** Identity, register, notifications, media, and ops, each with its
+  own database and migrations, behind an nginx gateway. The register service's database
+  tests (concurrent issues never take stock below zero, retries are idempotent, workspaces
+  are isolated) run in CI on PostgreSQL, and a smoke test signs in by one-time code and
+  checks that another account is refused. The app runs on a sample workspace in the browser
+  and does not call the services yet.
 
 | Layer | What it uses |
 | --- | --- |
-| Interface | Astro, JavaScript, CSS, no UI framework |
-| Team server | Node.js, SQLite, server-sent events |
-| Desktop | Tauri 2, Rust |
-| Delivery | Docker Compose, GitHub Actions |
+| Front end | React 18, TypeScript, Vite, MapLibre, ZXing, SheetJS |
+| Services | Rust, Axum, tower; identity, register, notifications, media, ops |
+| Gateway and runtime | nginx, Docker Compose |
+| Data | PostgreSQL (a database per service), Redis |
+| Observability | OpenTelemetry, Prometheus, Grafana, Tempo; a request ID in every log line |
+| Docs | Fumadocs, with an OpenAPI reference generated from the services |
+| Delivery | GitHub Actions (lint, type-check, tests, build, compose validation, database tests), Dependabot |
 
 ## Let's talk
 
